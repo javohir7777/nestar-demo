@@ -1,5 +1,6 @@
 import { Logout } from "@mui/icons-material";
-import { Box, Link, Menu, MenuItem, Stack } from "@mui/material";
+import { Box, Menu, MenuItem, Stack } from "@mui/material";
+import Link from "next/link";
 
 const Top = () => {
   return (
