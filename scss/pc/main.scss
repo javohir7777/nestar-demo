@@ -1,6 +1,9 @@
 /** IMPORTS **/
 @use "../variables.scss" as *;
+
 @use "./homepage/homepage.scss";
+@use "./property/property.scss";
+@use "./property/detail.scss";
 
 #pc-wrap {
   #top {
